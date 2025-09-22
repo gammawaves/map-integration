@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pin Location App</title>
+    <link rel="stylesheet" href="file.css" />
+
+    <!-- Load Google Maps JS API with Places library -->
+    <script
+      async
+      defer
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAkfVTudAgx027MhNA2xyaKXPrfVWFm0GM&libraries=places&callback=initMap"
+    ></script>
+  </head>
+  <body>
+    <h2>Click on the map to drop a pin 📍</h2>
+
+    <!-- Search input -->
+    <div id="search-container">
+      <input
+        id="search-input"
+        type="text"
+        placeholder="Search for places..."
+      />
+      <button id="locate-btn">📍 My Location</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="details">
+      <p><b>City:</b> <span id="city">-</span></p>
+      <p><b>District:</b> <span id="district">-</span></p>
+      <p><b>Latitude:</b> <span id="lat">-</span></p>
+      <p><b>Longitude:</b> <span id="lng">-</span></p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
